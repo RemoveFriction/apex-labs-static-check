@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#101928">
+<title>Friction Scan | Apex Labs · Remove Friction</title>
+<meta name="description" content="Estima o tempo e o custo de um processo manual. Uma ferramenta pública do Apex Labs, sem enviar os teus dados.">
+<style>
+:root{color-scheme:light;--bg:#f4f4ef;--ink:#131c2b;--muted:#526273;--line:#d6dcd7;--panel:#fff;--blue:#174eab;--dark:#101928;--dark2:#182537;--mint:#a7ead1;--mono:ui-monospace,SFMono-Regular,Consolas,monospace;--sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.53 var(--sans)}button,input,textarea{font:inherit}button{cursor:pointer}a{color:inherit}button:focus-visible,input:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid #377be5;outline-offset:3px}[hidden]{display:none!important}.frame{width:min(1190px,calc(100% - 88px));margin:auto}.mono,.badge,.step,.eyebrow,.shell-foot,.tag{font-family:var(--mono);letter-spacing:.065em}.top{min-height:77px;display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:10px;font-weight:760;text-decoration:none;letter-spacing:-.03em}.brand small{font-weight:550;color:var(--muted);font-size:11px;letter-spacing:.08em;text-transform:uppercase;display:block}.logo{border-radius:8px;width:34px;height:34px;background:var(--dark);padding:6px;color:var(--mint)}.nav{display:flex;align-items:center;gap:23px;font-size:13px;font-weight:650}.nav a{text-decoration:none}.nav a:hover{text-decoration:underline}.lang{border:1px solid #bdc8c0;background:transparent;color:var(--ink);border-radius:6px;padding:.47rem .64rem;font:600 11px var(--mono);min-height:40px}.eyebrow{display:flex;align-items:center;gap:10px;text-transform:uppercase;font-size:11px;color:var(--blue);font-weight:700}.eyebrow:before{content:"";width:21px;height:2px;background:#3575d4}.hero{padding:42px 0 34px;position:relative;display:grid;grid-template-columns:1fr minmax(190px,255px);gap:30px;align-items:end}.hero h1{font-size:clamp(2.6rem,6.3vw,5.15rem);line-height:.98;letter-spacing:-.072em;margin:15px 0 16px;max-width:850px;font-weight:780}.hero p{margin:0;color:var(--muted);max-width:53ch;font-size:1rem}.hero-note{border-left:1px solid #aebeb6;padding:1px 0 1px 16px;margin-bottom:4px}.hero-note strong{display:block;font-size:.88rem;margin-bottom:5px}.hero-note span{display:block;font-size:.79rem;line-height:1.55;color:var(--muted)}.shell{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);border:1px solid #cbd4ce;border-radius:15px;overflow:hidden;background:var(--panel);box-shadow:0 12px 35px #0e20120a}.controls,.report{padding:25px 27px}.report{background:var(--dark);color:white;position:relative}.step{font-size:10px;font-weight:700;text-transform:uppercase;color:var(--blue)}.report .step{color:var(--mint)}h2{font-size:1.42rem;letter-spacing:-.04em;margin:3px 0 11px;line-height:1.15}.field label{display:block;font-size:.79rem;font-weight:730;margin-bottom:6px}.control-top{display:flex;justify-content:space-between;gap:8px;align-items:baseline}.control-top h2{margin-bottom:13px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px 15px}.field.wide{grid-column:span 2}.examples{display:flex;flex-wrap:wrap;gap:6px;margin:3px 0 13px}.preset,.clear{border:1px solid #cbd6d1;background:#f7f9f7;color:#23374c;border-radius:6px;padding:5px 8px;min-height:34px;font-size:11px;font-weight:690}.preset:hover,.preset[aria-pressed=true]{border-color:#3168b4;background:#e9f1fb;color:#123e80}.clear{padding:5px 8px;background:transparent;border-color:transparent}.clear:hover{text-decoration:underline}.inputbox{display:flex;align-items:center;gap:4px;border:1px solid #b9c8c0;border-radius:7px;background:#fff;padding:0 8px 0 10px;overflow:hidden}.inputbox:focus-within{outline:2px solid #2a66c3;outline-offset:1px}.inputbox input{border:0;background:transparent;color:var(--ink);width:100%;min-width:0;height:39px;font-weight:670;font-variant-numeric:tabular-nums;padding:3px 0}.inputbox input:focus{outline:none}.inputbox small{white-space:nowrap;color:var(--muted);font-size:10px}.field-help{color:var(--muted);font-size:11px;margin:3px 0 0}.rangehead{display:flex;justify-content:space-between;align-items:center;gap:6px}.rangehead output{font:700 .77rem var(--mono);border-radius:4px;background:#e8f4ed;color:#153e33;padding:.22rem .42rem}.slider{width:100%;accent-color:var(--blue);height:24px;margin:4px 0 0}.smallprint{font-size:11px;color:var(--muted);margin:10px 0 0}.error{color:#8b2739;font-size:13px;margin:8px 0 0}.reporttop{display:flex;justify-content:space-between;gap:8px}.tag{border:1px solid #3b5860;color:#c5eadd;align-self:start;padding:4px 7px;border-radius:4px;font-size:9px;text-transform:uppercase;white-space:nowrap}.report h2{margin-bottom:15px}.headline{display:grid;gap:5px;border-top:1px solid #334557;padding:12px 0 11px}.headline .big{font-size:clamp(2.25rem,5vw,4.05rem);font-weight:760;letter-spacing:-.078em;font-variant-numeric:tabular-nums;line-height:1.03;color:var(--mint);overflow-wrap:anywhere}.klabel{color:#cadeed;font-size:.77rem}.metric-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.metric{border:1px solid #334557;border-radius:7px;padding:8px;background:var(--dark2)}.metric b{font-size:clamp(.85rem,2.1vw,1.15rem);line-height:1.2;display:block;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.metric span{display:block;font-size:10px;line-height:1.35;color:#cbdae7;margin-top:3px}.bars{margin:13px 0 0}.barrow{display:grid;grid-template-columns:70px minmax(0,1fr) 64px;gap:7px;align-items:center;margin:5px 0;font-size:10px;color:#d4e0ea}.barrow output{text-align:right;font-family:var(--mono)}.bar{height:6px;background:#2c3b4e;border-radius:12px;overflow:hidden}.bar i{display:block;height:100%;border-radius:12px;background:#7d9ccc}.barrow:last-child .bar i{background:var(--mint)}.next{display:flex;gap:8px;border-top:1px solid #334557;padding:10px 0 0;margin-top:11px;color:#dce7ed;font-size:.75rem;line-height:1.45}.next .arrow{color:var(--mint);font-size:1rem}.next strong{color:white}.actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:10px}.primary{color:#132d28;background:var(--mint);border:0;border-radius:6px;padding:8px 11px;font-weight:780;font-size:12px;min-height:37px}.primary:hover{background:#d3fbeb}.copyStatus{color:#dce7ed;font-size:11px;margin:0}.manual{width:100%;min-height:104px;resize:vertical;font-size:12px;color:#e8f4ff;background:#172b3b;border:1px solid #8199ae;border-radius:6px}.method{display:grid;grid-template-columns:1fr 1fr;gap:25px;padding:22px 0 19px;color:var(--muted);font-size:13px}.method details{border-top:1px solid var(--line);padding-top:10px}.method summary{cursor:pointer;font-weight:700;font-size:13px;color:var(--ink)}.method p{margin:.5rem 0}.footer{border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;padding:14px 0 22px;font-size:11px;color:var(--muted)}.footer a{color:var(--blue);font-weight:700}.shell-foot{font-size:10px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+@media(max-width:850px){.frame{width:calc(100% - 48px)}.hero{padding-top:30px}.controls,.report{padding:21px}.hero-note{font-size:.7rem}}@media(max-width:680px){.frame{width:calc(100% - 28px)}.top{min-height:62px}.nav{gap:9px}.nav>a{display:none}.hero{display:block;padding:28px 0 22px}.hero h1{font-size:clamp(2.5rem,11vw,3.8rem);margin-bottom:12px}.hero p{font-size:.93rem}.hero-note{display:none}.shell{grid-template-columns:1fr}.controls,.report{padding:18px}.inputbox input{height:43px}.primary{min-height:44px}.preset,.clear{min-height:38px}.metric b{font-size:1rem}.method{gap:12px;grid-template-columns:1fr;padding:15px 0}.footer{padding-bottom:18px}}@media(max-width:365px){.controls,.report{padding:12px}.metric span{font-size:9px}.metric b{font-size:.93rem}.form-grid{gap:11px 8px}.inputbox small{font-size:9px}}
+</style>
+</head>
+<body>
+<div class="frame">
+<header class="top">
+<a class="brand" href="https://removefriction.net/" aria-label="Remove Friction">
+<svg class="logo" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 5h17M3 12h12M3 19h7" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/><path d="M17 16l3 3-3 3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<span>Remove Friction<small>Apex Labs</small></span></a>
+<nav class="nav" aria-label="Navegação"><a href="#method" data-t="method">Como funciona</a><button type="button" class="lang" id="lang" aria-label="Switch to English">PT / <strong>EN</strong></button></nav>
+</header>
+<main>
+<section class="hero">
+<div><div class="eyebrow">01 / Friction Scan</div><h1 data-t="hero">Quanto custa um processo manual?</h1><p data-t="sub">Escolhe um processo, ajusta os números e vê o tempo que podes recuperar antes de investir numa automação.</p></div>
+<div class="hero-note"><strong data-t="noteTitle">Começa com um caso real.</strong><span data-t="note">Pedidos de aprovação, faturas ou leads. Mede primeiro o trabalho que se repete.</span></div>
+</section>
+<div class="shell">
+<section class="controls" aria-labelledby="processTitle">
+<div class="step" data-t="step1">01 / Processo</div>
+<div class="control-top"><h2 id="processTitle" data-t="process">Descreve o trabalho</h2><button class="clear" type="button" id="reset" data-t="reset">Repor exemplo</button></div>
+<div class="examples" aria-label="Exemplos"><button class="preset" data-p="approval" data-t="approval" aria-pressed="true" type="button">Aprovações</button><button class="preset" data-p="invoice" data-t="invoice" aria-pressed="false" type="button">Faturas</button><button class="preset" data-p="lead" data-t="lead" aria-pressed="false" type="button">Leads no CRM</button></div>
+<form id="inputs" novalidate>
+<div class="form-grid">
+<div class="field"><label for="runs" data-t="runs">Execuções por semana</label><div class="inputbox"><input id="runs" type="number" min="0" max="2000" step="1" value="12" inputmode="numeric"><small data-t="perWeek">/sem.</small></div></div>
+<div class="field"><label for="minutes" data-t="minutes">Minutos por execução</label><div class="inputbox"><input id="minutes" type="number" min="0" max="1440" step="1" value="18" inputmode="numeric"><small>min</small></div></div>
+<div class="field"><label for="rate" data-t="rate">Custo médio por hora</label><div class="inputbox"><input id="rate" type="number" min="0" max="1000" step=".01" value="30" inputmode="decimal"><small>€/h</small></div></div>
+<div class="field"><label for="setup" data-t="setup">Investimento inicial</label><div class="inputbox"><input id="setup" type="number" min="0" max="1000000" step=".01" value="750" inputmode="decimal"><small>€</small></div></div>
+<div class="field wide"><div class="rangehead"><label for="reduction" data-t="reduction">Tempo eliminável</label><output id="pct" for="reduction">45%</output></div><input class="slider" id="reduction" type="range" min="0" max="90" value="45" step="5" aria-describedby="range-help"><p class="field-help" id="range-help" data-t="range">Estima a parcela do trabalho que o novo processo pode retirar.</p></div>
+</div>
+<p class="error" id="invalid" role="status" hidden data-t="invalid">Preenche os campos com valores dentro dos limites indicados.</p>
+<p class="smallprint" data-t="privacy">Nada do que introduzes é guardado ou enviado.</p>
+</form>
+</section>
+<section class="report" aria-labelledby="resultsTitle">
+<div class="reporttop"><div><div class="step" data-t="step2">02 / Estimativa</div><h2 id="resultsTitle" data-t="results">O que podes recuperar</h2></div><span class="tag" data-t="scenario">Cenário</span></div>
+<div class="headline"><output class="big" id="saving" for="runs minutes rate reduction">—</output><span class="klabel" data-t="annual">valor anual do tempo recuperável</span></div>
+<div class="metric-grid">
+<div class="metric"><output id="annualCost"><b>—</b></output><span data-t="annualCost">Custo atual / ano</span></div>
+<div class="metric"><output id="hours"><b>—</b></output><span data-t="hours">Tempo recuperável / ano</span></div>
+<div class="metric"><output id="payback"><b>—</b></output><span data-t="payback">Retorno teórico</span></div>
+</div>
+<div class="bars" aria-label="Comparação de horas">
+<div class="barrow"><span data-t="before">Agora</span><div class="bar" aria-hidden="true"><i id="barBefore"></i></div><output id="valueBefore">—</output></div>
+<div class="barrow"><span data-t="after">Com melhoria</span><div class="bar" aria-hidden="true"><i id="barAfter"></i></div><output id="valueAfter">—</output></div>
+</div>
+<p class="next"><span class="arrow" aria-hidden="true">→</span><span><strong data-t="next">Primeiro passo:</strong> <span id="recommend"></span></span></p>
+<div class="actions"><button type="button" class="primary" id="copy" data-t="copy">Copiar resumo</button><span class="copyStatus" id="copyStatus" role="status"></span><textarea class="manual" id="manual" aria-label="Resumo para copiar" readonly hidden></textarea></div>
+</section>
+</div>
+<div class="method" id="method">
+<details><summary data-t="methodTitle">Como são feitas as contas?</summary><p data-t="methodText">Usamos 46 semanas de trabalho por ano. Custo atual = execuções × minutos ÷ 60 × custo/hora × 46. O valor recuperável aplica a percentagem estimada. O retorno divide o investimento inicial pelo valor recuperável mensal médio. Não inclui manutenção, licenças ou IVA.</p></details>
+<details><summary data-t="boundsTitle">O que esta estimativa não promete</summary><p data-t="boundsText">Tempo recuperado não equivale automaticamente a dinheiro em caixa. Antes de decidir, mede uma semana, inclui as exceções e verifica o que mudaria na prática. A app não recolhe dados nem faz pedidos a serviços externos.</p></details>
+</div>
+</main>
+<footer class="footer"><span class="shell-foot">APEX LABS / 01</span><a href="https://removefriction.net/" data-t="foot">Conhecer a Remove Friction ↗</a></footer>
+</div>
+<script>
+'use strict';
+const presets={approval:[12,18,30,750,45],invoice:[25,12,24,950,50],lead:[35,7,28,600,40]};
+const translations={
+pt:{method:'Como funciona',hero:'Quanto custa um processo manual?',sub:'Escolhe um processo, ajusta os números e vê o tempo que podes recuperar antes de investir numa automação.',noteTitle:'Começa com um caso real.',note:'Pedidos de aprovação, faturas ou leads. Mede primeiro o trabalho que se repete.',step1:'01 / Processo',process:'Descreve o trabalho',reset:'Repor exemplo',approval:'Aprovações',invoice:'Faturas',lead:'Leads no CRM',runs:'Execuções por semana',perWeek:'/sem.',minutes:'Minutos por execução',rate:'Custo médio por hora',setup:'Investimento inicial',reduction:'Tempo eliminável',range:'Estima a parcela do trabalho que o novo processo pode retirar.',invalid:'Preenche os campos com valores dentro dos limites indicados.',privacy:'Nada do que introduzes é guardado ou enviado.',step2:'02 / Estimativa',results:'O que podes recuperar',scenario:'Cenário',annual:'valor anual do tempo recuperável',annualCost:'Custo atual / ano',hours:'Tempo recuperável / ano',payback:'Retorno teórico',before:'Agora',after:'Com melhoria',next:'Primeiro passo:',copy:'Copiar resumo',copied:'Resumo copiado.',manual:'Seleciona e copia o resumo.',methodTitle:'Como são feitas as contas?',methodText:'Usamos 46 semanas de trabalho por ano. Custo atual = execuções × minutos ÷ 60 × custo/hora × 46. O valor recuperável aplica a percentagem estimada. O retorno divide o investimento inicial pelo valor recuperável mensal médio. Não inclui manutenção, licenças ou IVA.',boundsTitle:'O que esta estimativa não promete',boundsText:'Tempo recuperado não equivale automaticamente a dinheiro em caixa. Antes de decidir, mede uma semana, inclui as exceções e verifica o que mudaria na prática. A app não recolhe dados nem faz pedidos a serviços externos.',foot:'Conhecer a Remove Friction ↗',long:'Mede uma semana e procura uma melhoria mais pequena antes de investir.',quick:'Testa num só ponto do processo. Compara 10 casos antes e depois.',steady:'Conta 10 casos reais e separa os passos repetíveis das exceções.',empty:'Preenche os campos acima para obter um cenário comparável.',zero:'Começa por medir um caso real e identifica onde existe trabalho repetido.',months:'meses',under:'< 1 mês',week:'h/sem.',year:'h/ano',custom:'Cenário personalizado',summary:'Friction Scan · Estimativa',nav:'Navegação',samples:'Exemplos',comparison:'Comparação de horas',copyLabel:'Resumo para copiar'},
+en:{method:'How it works',hero:'What does a manual process cost?',sub:'Pick a process, change the numbers and see how much time you could get back before investing in automation.',noteTitle:'Start with a real example.',note:'Approval requests, invoices or leads. Measure the work that repeats first.',step1:'01 / Process',process:'Describe the work',reset:'Reset example',approval:'Approvals',invoice:'Invoices',lead:'CRM leads',runs:'Runs per week',perWeek:'/week',minutes:'Minutes per run',rate:'Average hourly cost',setup:'Upfront investment',reduction:'Time that could be removed',range:'Estimate the share of the work the improved process could remove.',invalid:'Enter numbers within the limits shown.',privacy:'Your inputs are not stored or sent anywhere.',step2:'02 / Estimate',results:'What you could recover',scenario:'Scenario',annual:'annual value of recoverable time',annualCost:'Current cost / year',hours:'Recoverable time / year',payback:'Theoretical payback',before:'Today',after:'After change',next:'First step:',copy:'Copy summary',copied:'Summary copied.',manual:'Select and copy the summary.',methodTitle:'How are the numbers calculated?',methodText:'The estimate uses 46 working weeks per year. Current cost = weekly runs × minutes ÷ 60 × hourly cost × 46. Recoverable value applies the estimated percentage. Payback divides upfront investment by estimated average monthly value. Maintenance, licences and VAT are not included.',boundsTitle:'What the estimate does not promise',boundsText:'Time recovered is not automatically cash saved. Before deciding, measure a week, count the exceptions and check what would change in practice. The app does not collect data or call external services.',foot:'Meet Remove Friction ↗',long:'Measure a week and look for a smaller improvement before investing.',quick:'Test a single step. Compare 10 real cases before and after the change.',steady:'Count 10 real cases and separate repeated steps from exceptions.',empty:'Fill the fields above to get a comparable estimate.',zero:'Start with a real case and find the work that repeats.',months:'months',under:'< 1 month',week:'h/week',year:'h/year',custom:'Custom scenario',summary:'Friction Scan · Estimate',nav:'Navigation',samples:'Examples',comparison:'Hours comparison',copyLabel:'Summary to copy'}};
+function calculate(runs,mins,rate,setup,pct){const weekly=runs*mins/60,annual=weekly*46,remaining=weekly*(1-pct/100),annualHours=annual*pct/100,annualCost=annual*rate,saving=annualHours*rate;return {weekly,annual,remaining,annualHours,annualCost,saving,payback:saving>0?setup*12/saving:null};}
+const $=id=>document.getElementById(id);
+const fields=['runs','minutes','rate','setup','reduction'].map($);
+let lang='pt',selection='approval',summary='';
+const tr=()=>translations[lang];
+const locale=()=>lang==='pt'?'pt-PT':'en-GB';
+const amount=n=>new Intl.NumberFormat(locale(),{maximumFractionDigits:n>=100?0:1}).format(n);
+const money=n=>new Intl.NumberFormat(locale(),{style:'currency',currency:'EUR',maximumFractionDigits:0}).format(n);
+function result(id,str){const b=$(id).querySelector('b');if(b)b.textContent=str;else $(id).textContent=str;}
+function render(){
+  const t=tr(),values=fields.map(el=>el.valueAsNumber),valid=fields.every((el,i)=>Number.isFinite(values[i])&&el.validity.valid);
+  $('pct').textContent=fields[4].value+'%';
+  $('invalid').hidden=valid;$('copy').disabled=!valid;$('manual').hidden=true;$('copyStatus').textContent='';
+  document.querySelectorAll('.preset').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.p===selection)));
+  if(!valid){['saving','annualCost','hours','payback','valueBefore','valueAfter'].forEach(id=>result(id,'—'));$('barBefore').style.width='0%';$('barAfter').style.width='0%';$('recommend').textContent=t.empty;summary='';return;}
+  const [runs,mins,rate,setup,pct]=values,a=calculate(runs,mins,rate,setup,pct);
+  const p=a.payback===null?'—':a.payback===0?'0 '+t.months:a.payback<1?t.under:amount(a.payback)+' '+t.months;
+  result('saving',money(a.saving));result('annualCost',money(a.annualCost));result('hours',amount(a.annualHours)+' h');result('payback',p);
+  result('valueBefore',amount(a.weekly)+' h');result('valueAfter',amount(a.remaining)+' h');
+  $('barBefore').style.width=a.weekly?'100%':'0%';$('barAfter').style.width=a.weekly?(100-pct)+'%':'0%';
+  const next=(!runs||!mins||pct===0)?t.zero:(a.payback!==null&&a.payback<=6)?t.quick:(a.payback!==null&&a.payback>12)?t.long:t.steady;
+  $('recommend').textContent=next;
+  summary=[t.summary+' | '+(selection?t[selection]:t.custom),t.runs+': '+amount(runs),t.minutes+': '+amount(mins),t.rate+': '+money(rate),t.setup+': '+money(setup),t.reduction+': '+pct+'%',t.annualCost+': '+money(a.annualCost),t.hours+': '+amount(a.annualHours)+' '+t.year,t.annual+': '+money(a.saving),t.payback+': '+p,t.next+' '+next,t.methodText].join('\n');
+}
+function translate(){
+ document.documentElement.lang=lang==='pt'?'pt-PT':'en-GB';
+ document.querySelectorAll('[data-t]').forEach(el=>{el.textContent=tr()[el.dataset.t];});
+ $('lang').textContent=lang==='pt'?'PT / EN':'EN / PT';
+ $('lang').setAttribute('aria-label',lang==='pt'?'Switch to English':'Mudar para português');
+ for(const [selector,key] of [['.nav','nav'],['.examples','samples'],['.bars','comparison'],['#manual','copyLabel']])document.querySelector(selector).setAttribute('aria-label',tr()[key]);
+ render();
+}
+function select(p){selection=p;fields.forEach((f,i)=>{f.value=presets[p][i];});render();}
+document.querySelectorAll('.preset').forEach(el=>el.addEventListener('click',()=>select(el.dataset.p)));
+$('reset').addEventListener('click',()=>select('approval'));
+$('lang').addEventListener('click',()=>{lang=lang==='pt'?'en':'pt';translate();});
+$('inputs').addEventListener('input',()=>{selection=null;render();});
+$('inputs').addEventListener('submit',e=>e.preventDefault());
+$('copy').addEventListener('click',async()=>{if(!summary)return;try{await navigator.clipboard.writeText(summary);$('copyStatus').textContent=tr().copied;}catch{$('manual').value=summary;$('manual').hidden=false;$('manual').focus();$('manual').select();$('copyStatus').textContent=tr().manual;}});
+translate();
+</script>
+</body>
+</html>
