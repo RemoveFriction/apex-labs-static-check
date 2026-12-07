@@ -1,0 +1,73 @@
+name: Apex App - teste de leitura
+on:
+  workflow_dispatch:
+permissions: {}
+jobs:
+  verify:
+    if: >-
+      github.repository == 'RemoveFriction/apex-labs-static-check' &&
+      github.event.repository.private == true &&
+      github.actor == 'RodmanPT' &&
+      github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Confirmar identidade e instalação
+        env:
+          APEX_GITHUB_APP_PRIVATE_KEY: ${{ secrets.APEX_GITHUB_APP_PRIVATE_KEY }}
+        shell: bash
+        run: |
+          node <<'JS'
+          const { sign } = require('node:crypto');
+          const appId = 6091089;
+          const login = 'RemoveFriction';
+          const slug = 'removefriction-apex-labs';
+          async function check() {
+            const pem = process.env.APEX_GITHUB_APP_PRIVATE_KEY;
+            delete process.env.APEX_GITHUB_APP_PRIVATE_KEY;
+            if (!pem) throw new Error('Secret não configurado.');
+            const now = Math.floor(Date.now() / 1000);
+            const b64 = (obj) => Buffer.from(JSON.stringify(obj)).toString('base64url');
+            const unsigned = b64({ alg: 'RS256', typ: 'JWT' }) + '.' +
+              b64({ iss: String(appId), iat: now - 60, exp: now + 480 });
+            let jwt;
+            try {
+              jwt = unsigned + '.' + sign('RSA-SHA256', Buffer.from(unsigned), pem).toString('base64url');
+            } catch {
+              throw new Error('O valor não é uma chave RSA válida.');
+            }
+            const headers = {
+              Authorization: 'Bearer ' + jwt,
+              Accept: 'application/vnd.github+json',
+              'X-GitHub-Api-Version': '2026-03-10'
+            };
+            async function get(path) {
+              let result;
+              try {
+                result = await fetch('https://api.github.com' + path, {
+                  method: 'GET', headers, redirect: 'error', signal: AbortSignal.timeout(10000)
+                });
+              } catch {
+                throw new Error('Não foi possível contactar a API GitHub.');
+              }
+              if (!result.ok) throw new Error('API GitHub: HTTP ' + result.status + ' em ' + path);
+              return result.json();
+            }
+            const app = await get('/app');
+            if (app.id !== appId || app.slug !== slug || app.owner?.login?.toLowerCase() !== login.toLowerCase()) {
+              throw new Error('A chave não corresponde à App esperada.');
+            }
+            const install = await get('/orgs/' + login + '/installation');
+            if (install.app_id !== appId || install.account?.login?.toLowerCase() !== login.toLowerCase() ||
+                install.account?.type !== 'Organization' || install.suspended_at) {
+              throw new Error('Instalação não é a esperada ou está suspensa.');
+            }
+            const p = install.permissions || {};
+            console.log('APEX_APP_CHECK OK | App: ' + appId + ' | instalação: ' +
+              Number(install.id) + ' | organização: ' + login);
+            console.log('All repositories: ' + (install.repository_selection === 'all'));
+            console.log('Contents write: ' + (p.contents === 'write'));
+            console.log('Repository creation write: ' + (p.repository_creation === 'write'));
+          }
+          check().catch(err => { console.error(err.message); process.exitCode = 1; });
+          JS
